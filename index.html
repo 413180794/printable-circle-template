@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Make circle templates in inches, cm or mm. Set a quantity, compare straight and staggered rows, and download a true-size PDF for Letter, A4 or A5.">
+<title>Printable Circle Template Generator | Free Actual-Size PDF</title>
+<link rel="canonical" href="https://413180794.github.io/printable-circle-template/">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Printable Circle Template Generator | Free Actual-Size PDF","description":"Make circle templates in inches, cm or mm. Set a quantity, compare straight and staggered rows, and download a true-size PDF for Letter, A4 or A5.","url":"https://413180794.github.io/printable-circle-template/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}</script>
+</head>
+<body>
+<main>
+<header><h1>Printable circle template</h1>
+<p>Choose a diameter and get a free, actual-size PDF.</p></header>
+<noscript>Enable JavaScript to generate a PDF in this browser.</noscript>
+<div class="workspace">
+<section aria-label="Template settings" id="settings">
+<div class="row"><label for="diameter">Diameter</label>
+<div class="segments" role="group" aria-label="Diameter unit"><button aria-pressed="true">in</button><button aria-pressed="false">cm</button><button aria-pressed="false">mm</button></div></div>
+<input id="diameter" type="number" inputmode="decimal" value="2" step="any" min="0" aria-describedby="error">
+<div class="pair"><label>Paper size<select id="paper"><option value="Letter">US Letter</option><option>A4</option><option>A5</option></select></label>
+<label>Circles needed<input type="number" inputmode="numeric" id="qty" min="1" max="1000" placeholder="Fill one sheet" aria-describedby="error"></label></div>
+<details><summary>Layout options</summary>
+<div class="pair"><label>Cutting gap<select id="gap"><option value="1">1 mm</option><option value="3" selected>3 mm</option><option value="6">6 mm</option><option value="10">10 mm</option></select></label>
+<label>Margin<select id="margin"><option value="6">6 mm</option><option value="10" selected>10 mm</option><option value="15">15 mm</option><option value="20">20 mm</option></select></label></div>
+<label class="check"><input id="mark" type="checkbox">Show center marks</label>
+<label class="check"><input id="straight" type="checkbox">Use straight rows only</label>
+</details>
+<div role="status"><p id="error"></p><strong id="total"></strong><p id="fit"></p></div>
+<button id="save" disabled>Download PDF</button>
+<p class="hint">Print at 100% or Actual size. Turn off Fit to page.</p>
+</section>
+<section id="preview" aria-label="PDF preview">
+<div class="row"><span id="caption">US Letter</span><span id="number">Page 1 of 1</span></div>
+<svg id="sheet" role="img" aria-label="Circle layout on paper"></svg>
+<div class="pager"><button id="prev" aria-label="Previous page" disabled>←</button><span id="shown"></span><button id="next" aria-label="Next page" disabled>→</button></div>
+</section>
+</div>
+<section class="more">
+<h2>Printing guides</h2>
+<nav><a href="print-at-actual-size/">How to check your print scale</a>
+<a href="circles-per-page/">How many circles fit on a page?</a>
+<a href="measure-diameter/">How to measure a lid for a round label</a></nav>
+</section>
+<section class="row more"><div><h2>Mixed sizes</h2><p>Combine several diameters in one PDF.</p></div><button id="upgrade" disabled>Coming soon</button></section>
+<footer>Generated on your device. No uploads, account or tracking scripts. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages hosting privacy</a></footer>
+</main>
+<script src="app.js" type="module"></script>
+</body></html>
